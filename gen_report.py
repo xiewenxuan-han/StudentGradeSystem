@@ -200,6 +200,6 @@ doc.add_paragraph(
 )
 
 # 保存
-path = r"C:\Users\LENOVO\PycharmProjects\StudentGradeSystem\实验报告.docx"
+path = r"实验报告.docx"
 doc.save(path)
 print("Report saved:", path)
