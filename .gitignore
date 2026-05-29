@@ -1,0 +1,20 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.so
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Data
+data.json
+
+# OS
+.DS_Store
+Thumbs.db
+*.docx
